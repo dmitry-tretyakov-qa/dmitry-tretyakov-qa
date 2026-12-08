@@ -3,13 +3,13 @@
 
 ## 📊 Statistics
 
-![](https://github-readme-stats.vercel.app/api?hide_rank=true&hide=issues,contribs&show_icons=true&locale=en&langs_count=8&card_width=320&username=tretyakovdima1-ship-it)
-![](https://github-readme-stats.vercel.app/api/top-langs/?layout=donut&langs_count=6&hide_progress=true&username=tretyakovdima1-ship-it)
+![](https://github-readme-stats.vercel.app/api?hide_rank=true&hide=issues,contribs&show_icons=true&locale=en&langs_count=8&card_width=320&username=dmitry-tretyakov-qa)
+![](https://github-readme-stats.vercel.app/api/top-langs/?layout=donut&langs_count=6&hide_progress=true&username=dmitry-tretyakov-qa)
 
 <!-- Выбор темы ↑↑: https://github.com/anuraghazra/github-readme-stats/blob/master/themes/README.md --> 
 <!-- Настройка отображения ↑↑: https://github.com/anuraghazra/github-readme-stats/ --> 
 
-![](https://github-readme-activity-graph.vercel.app/graph?&theme=high-contrast&username=tretyakovdima1-ship-it)
+![](https://github-readme-activity-graph.vercel.app/graph?&theme=high-contrast&username=dmitry-tretyakov-qa)
 
 <!-- Выбор темы ↑↑: https://github.com/Ashutosh00710/github-readme-activity-graph/blob/main/THEMES.md --> 
 
@@ -81,14 +81,18 @@
 <br>
 
 ## 📜 Education
-[<img src="/Certificate1.png" width="280px" hspace="10px" alt="Диплом»">](https://raw.githubusercontent.com/tretyakovdima1-ship-it/tretyakovdima1-ship-it/refs/heads/main/Certificate1.png)
-[<img src="/Certificate2.png" width="280px" hspace="10px" alt="Рекомендательное письмо»">](https://raw.githubusercontent.com/tretyakovdima1-ship-it/tretyakovdima1-ship-it/refs/heads/main/Certificate2.png)
-[<img src="/Diplom1.png" width="280px" hspace="10px" alt="Рекомендательное письмо»">](https://raw.githubusercontent.com/tretyakovdima1-ship-it/tretyakovdima1-ship-it/refs/heads/main/Diplom1.png)
+[<img src="/Certificate1.png" width="280px" hspace="10px" alt="Диплом»">](https://raw.githubusercontent.com/dmitry-tretyakov-qa/dmitry-tretyakov-qa/refs/heads/main/Certificate1.png)
+[<img src="/Certificate2.png" width="280px" hspace="10px" alt="Рекомендательное письмо»">](https://raw.githubusercontent.com/dmitry-tretyakov-qa/dmitry-tretyakov-qa/refs/heads/main/Certificate2.png)
+[<img src="/Diplom1.png" width="280px" hspace="10px" alt="Рекомендательное письмо»">](https://raw.githubusercontent.com/dmitry-tretyakov-qa/dmitry-tretyakov-qa/refs/heads/main/Diplom1.png)
 
 <br>
 <br>
 
 ## 💌 Контакт
+### 📂 Примеры тестовой документации и автотестов
+- **[qa-portfolio](https://github.com/dmitry-tretyakov-qa/qa-portfolio)** — обезличенные артефакты со стажировки и проектов: чек-листы (e-commerce), баг-репорты с логами, коллекции Postman и SQL-запросы.
+
+
 [![Email](https://img.shields.io/badge/Email-3b5998?style=flat-square&logo=Mail.Ru&logoColor=white)](mailto:tretyakovdima1@gmail.com)
 [![Telegram Badge](https://img.shields.io/badge/-Telegram-0088cc?style=flat-square&logo=Telegram&logoColor=white)](https://t.me/tretyakovdima)
 
