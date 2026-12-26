@@ -1,32 +1,35 @@
-# Дмитрий Третьяков　·　QA Engineer
+## Дмитрий Третьяков · QA Engineer
 
-**Web　/　Mobile　/　REST API　/　Telegram Mini Apps**
+[**Портфолио**][portfolio]　·　[Telegram](https://t.me/tretyakovdima)　·　[Email](mailto:tretyakovdima1@gmail.com)
 
-[![Portfolio](https://img.shields.io/badge/QA_PORTFOLIO-115E59?style=for-the-badge)](https://github.com/dmitry-tretyakov-qa/qa-portfolio) [![Telegram](https://img.shields.io/badge/Telegram-0369A1?style=for-the-badge&logo=telegram&logoColor=white)](https://t.me/tretyakovdima)　[tretyakovdima1@gmail.com](mailto:tretyakovdima1@gmail.com)
+Тестирую веб-сервисы, мобильные приложения и Telegram-ботов. Чтобы найти причину сбоя, сопоставляю действия пользователя с запросами API, логами и данными в PostgreSQL.
 
-Тестирую интернет-магазины, ботов и Mini Apps. Если оформление заказа зависает, смотрю, какой запрос ушёл с клиента, что вернул API и сохранился ли заказ в базе. Так можно отделить ошибку интерфейса от сбоя на сервере и проверить риск повторного заказа.
+### Оформление заказа · 26 автотестов
 
-## Из баг-репорта в автотест
+В [баг-репорте][bug] промокод `sale20` вызывает ошибку 500. В учебном проекте проверил, что `sale20` и `SALE20` дают одинаковую скидку. Когда отключил приведение к верхнему регистру, три теста упали.
 
-> Покупатель ввёл `sale20` вместо `SALE20`. Сервер вернул 500, а на экране остался индикатор загрузки.
+[22 проверки API][api]　·　[4 проверки логики бота][bot]　·　[Результаты CI][ci]
 
-В [учебном проекте](https://github.com/dmitry-tretyakov-qa/qa-portfolio) воспроизвёл логику скидки и проверил, что при любом регистре кода сумма снижается с 1 000 до 800 ₽. В сценарии бота отдельно проверил, что опечатку можно исправить и два чата не влияют друг на друга.
+### Примеры работ
 
-[Баг-репорт](https://github.com/dmitry-tretyakov-qa/qa-portfolio/blob/main/01-test-documentation/bug-reports.md)　→　[22 проверки API](https://github.com/dmitry-tretyakov-qa/qa-portfolio/blob/main/04-automation/api.test.mjs)　→　[4 проверки логики бота](https://github.com/dmitry-tretyakov-qa/qa-portfolio/blob/main/04-automation/bot.test.mjs)　→　[CI](https://github.com/dmitry-tretyakov-qa/qa-portfolio/actions)
-
-## Примеры работ
-
-| Задача | Инструменты | Материал |
-|---|---|---|
-| Проверить путь покупателя на разных экранах | DevTools · Charles Proxy | [Чек-лист](https://github.com/dmitry-tretyakov-qa/qa-portfolio/blob/main/01-test-documentation/checklist-ecommerce.md) |
-| Проверить выдачу каталога | Postman · REST · JSON | [Коллекция](https://github.com/dmitry-tretyakov-qa/qa-portfolio/blob/main/02-api-testing-postman/collection-sample.json) |
-| Найти заказы без товаров и расхождения в суммах | SQL · PostgreSQL | [Запросы](https://github.com/dmitry-tretyakov-qa/qa-portfolio/blob/main/03-sql-queries/queries.sql) |
-
-На стажировке в **In Element** тестировал веб-версию магазина, мобильный интерфейс и админку. Проверил более 20 эндпоинтов REST API, работал с логами в Kibana и оформлял дефекты в Yandex Tracker.
+- **Web и Mobile** — [чек-лист интернет-магазина][web] и [баг-репорты с логами][bug]
+- **Postman** — [проверка статуса, времени ответа и содержимого каталога][post]
+- **SQL** — [поиск заказов без товаров и расхождений в суммах][sql]
 
 <details>
 <summary>Стажировка и обучение</summary>
 
+В **In Element** тестировал магазин и админку, проверил более 20 эндпоинтов REST API. Анализировал трафик в Charles Proxy, искал ошибки в Kibana и оформлял дефекты в Yandex Tracker.
+
 [Стажировка](./internshipENG.png) · [Сертификат 1](./Certificate1.png) · [Сертификат 2](./Certificate2.png) · [Диплом](./Diplom1.png)
 
 </details>
+
+[portfolio]: https://github.com/dmitry-tretyakov-qa/qa-portfolio
+[ci]: https://github.com/dmitry-tretyakov-qa/qa-portfolio/actions
+[bug]: https://github.com/dmitry-tretyakov-qa/qa-portfolio/blob/main/01-test-documentation/bug-reports.md
+[web]: https://github.com/dmitry-tretyakov-qa/qa-portfolio/blob/main/01-test-documentation/checklist-ecommerce.md
+[post]: https://github.com/dmitry-tretyakov-qa/qa-portfolio/blob/main/02-api-testing-postman/collection-sample.json
+[sql]: https://github.com/dmitry-tretyakov-qa/qa-portfolio/blob/main/03-sql-queries/queries.sql
+[api]: https://github.com/dmitry-tretyakov-qa/qa-portfolio/blob/main/04-automation/api.test.mjs
+[bot]: https://github.com/dmitry-tretyakov-qa/qa-portfolio/blob/main/04-automation/bot.test.mjs
