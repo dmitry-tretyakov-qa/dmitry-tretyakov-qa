@@ -1,27 +1,38 @@
-## Дмитрий Третьяков · QA Engineer
+<h2 align="center">Hi, I'm Dmitry 👋</h2>
+<p align="center"><strong>QA Engineer</strong> &nbsp; · &nbsp; Web & Mobile &nbsp; · &nbsp; REST APIs &nbsp; · &nbsp; Telegram Mini Apps</p>
+<p align="center">
+<a href="https://github.com/dmitry-tretyakov-qa/qa-portfolio"><img alt="QA Portfolio" src="https://img.shields.io/badge/Portfolio-2563EB?style=flat-square&logo=github&logoColor=white" height="25"></a>&nbsp;
+<a href="https://t.me/tretyakovdima"><img alt="Telegram" src="https://img.shields.io/badge/Telegram-253449?style=flat-square&logo=telegram&logoColor=38BDF8" height="25"></a>&nbsp;
+<a href="mailto:tretyakovdima1@gmail.com"><img alt="Email" src="https://img.shields.io/badge/Email-253449?style=flat-square&logo=gmail&logoColor=white" height="25"></a>
+</p>
 
-[**Портфолио**][portfolio]　·　[Telegram](https://t.me/tretyakovdima)　·　[Email](mailto:tretyakovdima1@gmail.com)
+### 🧰 Toolbox
 
-Тестирую веб-сервисы, мобильные приложения и Telegram-ботов. Чтобы найти причину сбоя, сопоставляю действия пользователя с запросами API, логами и данными в PostgreSQL.
+**API & data**  
+<img src="https://skillicons.dev/icons?i=postman,postgres,mongodb,kafka&theme=dark" height="38" alt="Postman, PostgreSQL, MongoDB, Kafka">
 
-### Оформление заказа · 26 автотестов
+**Web & mobile**  
+<img src="https://skillicons.dev/icons?i=androidstudio,figma,html,css&theme=dark" height="38" alt="Android Studio, Figma, HTML, CSS">
 
-В [баг-репорте][bug] промокод `sale20` вызывает ошибку 500. В учебном проекте проверил, что `sale20` и `SALE20` дают одинаковую скидку. Когда отключил приведение к верхнему регистру, три теста упали.
+**Automation & CI**  
+<img src="https://skillicons.dev/icons?i=js,nodejs,cypress,git,githubactions,docker&theme=dark" height="38" alt="JavaScript, Node.js, Cypress, Git, GitHub Actions, Docker">
 
-[22 проверки API][api]　·　[4 проверки логики бота][bot]　·　[Результаты CI][ci]
+### 🧪 Checkout regression
 
-### Примеры работ
+One lowercase promo code triggered a 500 error. I turned that [bug report][bug] into a demo suite covering discounts, rounding and Telegram chat isolation.
 
-- **Web и Mobile** — [чек-лист интернет-магазина][web] и [баг-репорты с логами][bug]
-- **Postman** — [проверка статуса, времени ответа и содержимого каталога][post]
-- **SQL** — [поиск заказов без товаров и расхождений в суммах][sql]
+[**22 API tests**][api]　 ·　 [**4 bot tests**][bot]　 ·　 [CI runs][ci]
+
+### 📂 Work samples
+
+[Web & mobile checklist][web]　 ·　 [Bug reports][bug]　 ·　 [Postman collection][post]　 ·　 [SQL queries][sql]
 
 <details>
-<summary>Стажировка и обучение</summary>
+<summary>🎓 Internship & education</summary>
 
-В **In Element** тестировал магазин и админку, проверил более 20 эндпоинтов REST API. Анализировал трафик в Charles Proxy, искал ошибки в Kibana и оформлял дефекты в Yandex Tracker.
+At **In Element**, I tested 20+ REST endpoints, traced requests in Charles Proxy and investigated errors in Kibana.
 
-[Стажировка](./internshipENG.png) · [Сертификат 1](./Certificate1.png) · [Сертификат 2](./Certificate2.png) · [Диплом](./Diplom1.png)
+[Internship](./internshipENG.png) · [Certificate 1](./Certificate1.png) · [Certificate 2](./Certificate2.png) · [Diploma](./Diplom1.png)
 
 </details>
 
