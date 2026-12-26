@@ -19,9 +19,11 @@
 
 ### 🧪 Checkout regression
 
+[![Allure report · API and bot test results](https://dmitry-tretyakov-qa.github.io/qa-portfolio/summary.svg)](https://dmitry-tretyakov-qa.github.io/qa-portfolio/)
+
 One lowercase promo code triggered a 500 error. I turned that [bug report][bug] into a demo suite covering discounts, rounding and Telegram chat isolation.
 
-[**22 API tests**][api]　 ·　 [**4 bot tests**][bot]　 ·　 [CI runs][ci]
+[**22 API tests**][api]　 ·　 [**4 bot tests**][bot]　 ·　 [**Allure report ↗**](https://dmitry-tretyakov-qa.github.io/qa-portfolio/)
 
 ### 📂 Work samples
 
